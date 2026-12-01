@@ -1,15 +1,10 @@
 ## Hi there 👋
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Nagato-Yukii&theme=dark&ring_color=800080&text_color=ADD8E6&title_color=FFFF00" alt="Nagato-Yukii's GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Nagato-Yukii&show_icons=true&theme=tokyonight&hide_border=true" alt="Nagato-Yukii's GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Nagato-Yukii&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Nagato-Yukii&theme=dark&text_color=ADD8E6&title_color=FFFF00&hide_title=true" alt="Top Langs" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nagato-Yukii&theme=tokyo-night" alt="Nagato-Yukii's GitHub Activity Graph" />
-  </a>
+  <img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nagato-Yukii&theme=tokyonight" alt="Nagato-Yukii's Profile Summary & Activity" />
 </p>
